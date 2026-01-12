@@ -1,0 +1,5 @@
+langchain
+langchian_google_genai
+python-dotenv
+
+
