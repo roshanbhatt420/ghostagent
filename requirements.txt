@@ -1,5 +1,5 @@
-langchain
-langchian_google_genai
-python-dotenv
-
-
+jupyter-notebook
+langchain-ollamapip 
+fastapi
+uvicorn 
+pydantic
